@@ -50,11 +50,11 @@ const App: React.FC = () => {
           <div 
             className="flex items-center gap-6 cursor-pointer group"
             onClick={handleHome}
-            title="Return Home"
+            title="返回首页"
           >
             <div>
               <h1 className="text-3xl font-black text-clay-text tracking-tight leading-none group-hover:text-clay-primary transition-colors">NEURO_HIST</h1>
-              <span className="text-xs font-bold text-clay-secondary tracking-widest uppercase">Schmidhuber Archive v2.0</span>
+              <span className="text-xs font-bold text-clay-secondary tracking-widest uppercase">Schmidhuber 档案 v2.0</span>
             </div>
           </div>
           

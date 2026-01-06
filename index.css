@@ -1,0 +1,12 @@
+/* Additional styles for the app */
+
+/* Ensure markdown bold/strong elements render correctly */
+.prose strong {
+  font-weight: 700;
+  color: #2d6cdf;
+}
+
+.prose b {
+  font-weight: 700;
+  color: #2d6cdf;
+}

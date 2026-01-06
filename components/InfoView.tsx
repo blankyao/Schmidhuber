@@ -40,9 +40,9 @@ export const InfoView: React.FC = () => {
         
         {/* Header */}
         <div className="text-center py-6">
-           <h1 className="text-4xl md:text-5xl font-black text-clay-text tracking-tight mb-4">About This Project</h1>
+           <h1 className="text-4xl md:text-5xl font-black text-clay-text tracking-tight mb-4">关于本项目</h1>
            <p className="text-clay-secondary font-medium max-w-xl mx-auto">
-             Archiving the history of Deep Learning through a modern, interactive lens.
+             以现代、互动的视角记录深度学习的历史。
            </p>
         </div>
 
@@ -72,14 +72,14 @@ export const InfoView: React.FC = () => {
           
           <h2 className="text-2xl font-black text-clay-primary mb-6 tracking-tight flex items-center gap-3 relative z-10">
              <SparklesIcon />
-             <span>Purpose & Dedication</span>
+             <span>目的与致敬</span>
           </h2>
           <div className="prose prose-lg text-clay-text/80 leading-relaxed font-medium relative z-10">
             <p>
-              This interactive documentation was developed independently as a digital homage to the pioneering work of <strong>Jürgen Schmidhuber</strong>.
+              这份互动文档是独立开发的，旨在向<strong>Jürgen Schmidhuber</strong>的开创性工作致以数字化的敬意。
             </p>
             <p>
-              Its primary mission is to illuminate the often-overlooked foundations of Deep Learning. This project is not intended to diminish or replace original academic sources, but rather to <strong>amplify and praise</strong> the monumental contributions made to the field of Artificial Intelligence. By presenting this history in an accessible, modern format, we hope to ensure these milestones are celebrated by a new generation of engineers and researchers.
+              其主要使命是阐明深度学习常被忽视的基础。本项目无意贬低或取代原始学术来源，而是希望<strong>放大和赞扬</strong>对人工智能领域做出的巨大贡献。通过易于理解的现代格式呈现这段历史，我们希望确保新一代工程师和研究人员能够铭记这些里程碑。
             </p>
           </div>
         </ClayCard>
@@ -87,13 +87,13 @@ export const InfoView: React.FC = () => {
         {/* Citations & Sources */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <ClayCard variant="inset" className="p-6 md:p-8 space-y-6">
-             <h3 className="text-sm font-black text-clay-secondary uppercase tracking-widest mb-4">Primary Sources</h3>
+             <h3 className="text-sm font-black text-clay-secondary uppercase tracking-widest mb-4">主要来源</h3>
              
              <a href="https://people.idsia.ch/~juergen/deep-learning-history.html" target="_blank" rel="noopener noreferrer" className="block group">
                  <ClayCard variant="surface" className="p-4 flex items-center justify-between group-hover:scale-[1.02] group-hover:bg-white/40 transition-all">
                     <div>
-                       <div className="text-[10px] font-bold text-clay-primary uppercase tracking-wider mb-1">Original Archive</div>
-                       <div className="font-bold text-clay-text text-sm">Deep Learning History 1990-1991</div>
+                       <div className="text-[10px] font-bold text-clay-primary uppercase tracking-wider mb-1">原始档案</div>
+                       <div className="font-bold text-clay-text text-sm">深度学习历史 1990-1991</div>
                     </div>
                     <span className="text-clay-secondary opacity-50 group-hover:opacity-100"><ArrowUpRight/></span>
                  </ClayCard>
@@ -102,8 +102,8 @@ export const InfoView: React.FC = () => {
               <a href="https://people.idsia.ch/~juergen/most-cited-neural-nets.html" target="_blank" rel="noopener noreferrer" className="block group">
                  <ClayCard variant="surface" className="p-4 flex items-center justify-between group-hover:scale-[1.02] group-hover:bg-white/40 transition-all">
                      <div>
-                       <div className="text-[10px] font-bold text-clay-secondary uppercase tracking-wider mb-1">Additional Context</div>
-                       <div className="font-bold text-clay-text text-sm">Most Cited Neural Networks</div>
+                       <div className="text-[10px] font-bold text-clay-secondary uppercase tracking-wider mb-1">补充资料</div>
+                       <div className="font-bold text-clay-text text-sm">被引用最多的神经网络</div>
                     </div>
                     <span className="text-clay-secondary opacity-50 group-hover:opacity-100"><ArrowUpRight/></span>
                  </ClayCard>
@@ -111,7 +111,7 @@ export const InfoView: React.FC = () => {
           </ClayCard>
 
           <ClayCard variant="inset" className="p-6 md:p-8 space-y-6">
-             <h3 className="text-sm font-black text-clay-secondary uppercase tracking-widest mb-4">Connect</h3>
+             <h3 className="text-sm font-black text-clay-secondary uppercase tracking-widest mb-4">联系</h3>
              
              <a href="https://x.com/SchmidhuberAI" target="_blank" rel="noopener noreferrer" className="block group">
                  <ClayCard variant="surface" className="p-4 flex items-center justify-between group-hover:scale-[1.02] group-hover:bg-white/40 transition-all">
@@ -122,7 +122,7 @@ export const InfoView: React.FC = () => {
                           </svg>
                        </div>
                        <div>
-                         <div className="text-[10px] font-bold text-clay-secondary uppercase tracking-wider mb-0.5">Author</div>
+                         <div className="text-[10px] font-bold text-clay-secondary uppercase tracking-wider mb-0.5">作者</div>
                          <div className="font-bold text-clay-text text-sm">@SchmidhuberAI</div>
                        </div>
                     </div>
@@ -134,11 +134,11 @@ export const InfoView: React.FC = () => {
 
         {/* Developer Credits */}
         <ClayCard className="p-8 md:p-10 flex flex-col items-center text-center">
-           <h2 className="text-sm font-black text-clay-secondary uppercase tracking-widest mb-6">App Development & Design</h2>
+           <h2 className="text-sm font-black text-clay-secondary uppercase tracking-widest mb-6">应用开发与设计</h2>
            
            <div className="mb-6">
               <h3 className="text-3xl font-black text-clay-text mb-1">Matthew Robert Wesney</h3>
-              <p className="text-clay-primary font-bold">Frontend Engineer & Designer</p>
+              <p className="text-clay-primary font-bold">前端工程师与设计师</p>
            </div>
                  
            <div className="flex flex-wrap justify-center gap-4 w-full max-w-lg">

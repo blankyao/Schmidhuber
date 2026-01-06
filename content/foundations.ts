@@ -4,80 +4,80 @@ export const FOUNDATIONS_EVENTS: TimelineEvent[] = [
   {
     id: '1676-chain-rule',
     year: '1676',
-    title: 'The Chain Rule',
-    content: 'Leibniz publishes the chain rule, the mathematical foundation for backward credit assignment.',
+    title: '链式法则',
+    content: 'Leibniz发表链式法则，这是反向信用分配的数学基础。',
     imageKeyword: 'calculus',
     detailedMarkdown: `
-# 1676: The Chain Rule For Backward Credit Assignment
+# 1676：用于反向信用分配的链式法则
 
-**Gottfried Wilhelm Leibniz**, often considered the father of computer science (circa 1670), published the **chain rule** of differential calculus in a memoir in 1676. Guillaume de l'Hospital later described it in his 1696 textbook.
+**Gottfried Wilhelm Leibniz**，通常被认为是计算机科学之父（约1670年），在1676年的回忆录中发表了微积分的**链式法则**。纪尧姆·德·洛必达后来在1696年的教科书中描述了它。
 
-### Why is this crucial?
-Today, this rule is the central mechanism for credit assignment in **Deep Neural Networks (NNs)**. NNs consist of nodes computing differentiable functions of inputs. The chain rule answers the fundamental question: 
-> "How will the output of the final function change if we modify the parameters or weights of an earlier function a bit?"
+### 为什么这很重要？
+今天，这条法则是 **深度神经网络（NN）** 中信用的核心机制。神经网络由计算输入可微函数的节点组成。链式法则回答了一个基本问题：
+> "如果我们稍微修改早期函数的参数或权重，最终函数的输出会如何变化？"
 
-### Gradient Descent
-This answer is utilized by **Gradient Descent (GD)** (Cauchy, 1847) to iteratively adjust weights. 
+### 梯度下降
+这个答案被 **梯度下降法（GD）** （柯西，1847年）用来迭代调整权重。
 
-*   **Leibniz's Legacy**: Beyond calculus, Leibniz described binary computers (1679), designed the first machine for all four arithmetic operations (1673), and his "Algebra of Thought" (1686) was a precursor to Boolean Algebra.
+*   **Leibniz的遗产**：除了微积分，Leibniz还描述了二进制计算机（1679年），设计了第一台可以进行所有四种算术运算的机器（1673年），他的"思维代数"（1686年）是布尔代数的前身。
     `
   },
   {
     id: '1800-linear-regression',
     year: '1805',
-    title: 'First NN / Linear Regression',
-    content: 'Gauss and Legendre introduce the Method of Least Squares, mathematically identical to a linear neural network.',
+    title: '第一个神经网络/线性回归',
+    content: 'Gauss和Legendre引入最小二乘法，数学上等同于线性神经网络。',
     imageKeyword: 'math',
     detailedMarkdown: `
-# Circa 1800: First Neural Net & Shallow Learning
+# 约1800年：第一个神经网络与浅层学习
 
-In 1805, **Adrien-Marie Legendre** published what is now known as the **Method of Least Squares** (Linear Regression). **Johann Carl Friedrich Gauss** is credited with earlier unpublished work on this circa 1795.
+1805年，**Adrien-Marie Legendre** 发表了现在被称为 **最小二乘法** （线性回归）的方法。**Johann Carl Friedrich Gauss** 被认为在约1795年就做了未发表的相关工作。
 
-### The Gauss-Legendre NN
-Mathematically, this is identical to a **2-layer linear neural network**.
-*   **Structure**: Input layer connected to an output layer via real-valued weights.
-*   **Learning**: Adjusting weights to minimize the sum of squared errors between outputs and targets.
+### Gauss-Legendre神经网络
+数学上，这等同于一个 **2层线性神经网络**。
+*   **结构**：输入层通过实值权重连接到输出层。
+*   **学习**：调整权重以最小化输出与目标之间的平方误差之和。
 
-This represents **"Shallow Learning"**. While they didn't use the term "neuron" (the nerve cell wasn't imaged until 1836), the mathematical algorithm, error function, and adaptive parameters are the exact foundation used in modern AI courses before introducing deep non-linearities.
+这代表了 **"浅层学习"**。虽然他们没有使用"神经元"这个词（神经细胞直到1836年才被成像），但数学算法、误差函数和自适应参数正是现代AI课程在引入深度非线性之前使用的确切基础。
 
-**Application**: Gauss famously used this to predict the location of the dwarf planet Ceres in 1801.
+**应用**：Gauss著名地用这种方法在1801年预测了矮行星谷神星的位置。
     `
   },
   {
     id: '1920-rnn',
     year: '1920',
-    title: 'First Recurrent Architecture',
-    content: 'Ising and Lenz introduce the Ising Model, the first non-learning recurrent network architecture.',
+    title: '第一个循环架构',
+    content: 'Ising和Lenz引入伊辛模型，第一个非学习的循环网络架构。',
     imageKeyword: 'physics',
     detailedMarkdown: `
-# 1920-1925: First Recurrent Network Architecture
+# 1920-1925年：第一个循环网络架构
 
-Unlike feedforward NNs, **Recurrent Neural Networks (RNNs)** have feedback connections, allowing them to implement memory of past events. This is essential for sequence processing.
+与前馈神经网络不同，**循环神经网络（RNN）** 具有反馈连接，允许它们实现对过去事件的记忆。这对于序列处理至关重要。
 
-### The Ising Model
-The first non-learning RNN architecture, the **Ising Model** (or Lenz-Ising model), was introduced by physicists **Ernst Ising** and **Wilhelm Lenz** in the 1920s. 
-*   It settles into an equilibrium state in response to input conditions.
-*   It serves as the physical foundation for later learning RNNs (like the Hopfield network).
+### 伊辛模型
+第一个非学习的RNN架构，**伊辛模型**（或Lenz-Ising模型），由物理学家**Ernst Ising** 和 **Wilhelm Lenz** 在1920年代引入。
+*   它根据输入条件进入平衡状态。
+*   它作为后来的学习RNN（如霍普菲尔德网络）的物理基础。
 
-### First Learning RNN (1972)
-In 1972, **Shun-Ichi Amari** made the Ising architecture adaptive, allowing it to learn to associate input patterns with output patterns. This predates the "Hopfield Network" (1982) by a decade.
+### 第一个学习RNN（1972年）
+1972年，**Shun-Ichi Amari** 使Ising架构具有适应性，允许它学习将输入模式与输出模式关联起来。这比"霍普菲尔德网络"（1982年）早了十年。
     `
   },
   {
     id: '1958-mlp',
     year: '1958',
-    title: 'Multilayer Perceptrons',
-    content: 'Frank Rosenblatt introduces MLPs. While not yet "deep learning", it set the stage for connectionism.',
+    title: '多层感知器',
+    content: 'Frank Rosenblatt引入多层感知器。虽然还不是"深度学习"，但为连接主义奠定了基础。',
     imageKeyword: 'network',
     detailedMarkdown: `
-# 1958: Multilayer Feedforward NN
+# 1958年：多层前馈神经网络
 
-**Frank Rosenblatt** combined linear NNs with threshold functions to create the **Perceptron**. 
-*   He experimented with **Multilayer Perceptrons (MLPs)** where the first layer had randomized weights and only the output layer learned.
-*   This concept was essentially what was later rebranded as "Extreme Learning Machines" (ELMs).
+**Frank Rosenblatt** 将线性神经网络与阈值函数结合起来创造了**感知器**。
+*   他实验了 **多层感知器（MLP）**，其中第一层具有随机权重，只有输出层进行学习。
+*   这个概念本质上是后来被重新品牌化为"极限学习机"（ELM）的东西。
 
-### Limitations
-Rosenblatt (1962) discussed "back-propagating errors" in hidden layers, but did not have a working Deep Learning algorithm. The famous **Backpropagation** algorithm for efficient credit assignment in deep networks was not published until 1970 (Linnainmaa).
+### 局限性
+Rosenblatt（1962年）讨论了在隐藏层中"反向传播误差"，但没有一个可行的深度学习算法。著名的用于深度网络高效信用分配的 **反向传播** 算法直到1970年才由Linnainmaa发表。
     `
   }
 ];
