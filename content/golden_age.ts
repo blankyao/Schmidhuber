@@ -4,78 +4,78 @@ export const GOLDEN_AGE_EVENTS: TimelineEvent[] = [
   {
     id: '1990-gan',
     year: '1990',
-    title: 'GANs & Curiosity',
-    content: 'Schmidhuber introduces Generative Adversarial Networks and Artificial Curiosity.',
+    title: '生成对抗网络与好奇心',
+    content: 'Schmidhuber引入生成对抗网络和人工好奇心。',
     imageKeyword: 'adversary',
     detailedMarkdown: `
-# 1990: Generative Adversarial Networks (GANs)
+# 1990年：生成对抗网络（GAN）
 
-Long before the 2014 "GAN" paper, **Jürgen Schmidhuber** (1990) proposed **Artificial Curiosity** using adversarial principles.
+早在2014年"GAN"论文之前，**Jürgen Schmidhuber** （1990年）使用对抗原则提出了 **人工好奇心**。
 
-### The Minimax Game
-*   **Controller (Generator)**: Generates outputs/experiments to maximize the error of the predictor.
-*   **World Model (Predictor/Discriminator)**: Learns to predict the consequences of the controller's actions (minimizing error).
+### 极大极小博弈
+*   **控制器（生成器）**：生成输出/实验以最大化预测器的误差。
+*   **世界模型（预测器/判别器）**：学习预测控制器行为的后果（最小化误差）。
 
-This "fight" motivates the system to invent novel patterns and explore the world, laying the groundwork for modern Generative AI and deepfakes.
+这种"斗争"激励系统发明新颖的模式并探索世界，为现代生成AI和深度伪造奠定了基础。
     `
   },
   {
     id: '1991-transformers',
     year: '1991',
-    title: 'Linear Transformers',
-    content: 'Schmidhuber publishes the Unnormalized Linear Transformer (Fast Weight Programmers).',
+    title: '线性变换器',
+    content: 'Schmidhuber发表非归一化线性变换器（快速权重编程器）。',
     imageKeyword: 'transformer',
     detailedMarkdown: `
-# 1991: Roots of the Transformer
+# 1991年：变换器的根源
 
-The **Transformer** (the "T" in ChatGPT) relies on **Key-Value attention**. 
+**变换器** （ChatGPT中的"T"）依赖于 **键-值注意力**。
 
-In 1991, Schmidhuber published the **Unnormalized Linear Transformer** (then called "Fast Weight Programmers").
-*   **Mechanism**: A slow net learns to program the weights of a fast net (using additive outer products of self-invented activation patterns).
-*   **Equivalence**: Formally equivalent to modern Transformers with linearized self-attention.
-*   **1993**: Extended to "internal spotlights of attention" in recurrent networks.
+1991年，Schmidhuber发表了 **非归一化线性变换器** （当时称为"快速权重编程器"）。
+*   **机制**：一个慢速网络学习快速网络的权重（使用自创激活模式的外积）。
+*   **等价性**：形式上等价于具有线性化自注意力的现代变换器。
+*   **1993年**：扩展到循环网络中的"内部注意力焦点"。
 
-This was a highly parallelizable alternative to RNNs, published when compute was millions of times more expensive than today.
+这是一个高度可并行的RNN替代方案，发表时的计算成本比今天昂贵数百万倍。
     `
   },
   {
     id: '1991-pretraining',
     year: '1991',
-    title: 'Pre-Training & Distillation',
-    content: 'Deep Learning via Unsupervised Pre-Training (the P in ChatGPT) and Knowledge Distillation.',
+    title: '预训练与蒸馏',
+    content: '通过无监督预训练进行深度学习（ChatGPT中的P）和知识蒸馏。',
     imageKeyword: 'teach',
     detailedMarkdown: `
-# 1991: Pre-Training & Distillation
+# 1991年：预训练与蒸馏
 
-### The "P" in ChatGPT
-Before 2010, deep learning was difficult. Schmidhuber (1991) introduced **Unsupervised Pre-Training** via a **Neural History Compressor**.
-*   A hierarchy of RNNs where each level tries to predict the input, passing only "unexpected" data to the next level.
-*   This facilitates very deep learning (depth > 1000) by compressing sequence representations.
+### ChatGPT中的"P"
+在2010年之前，深度学习很困难。Schmidhuber（1991年）通过 **神经历史压缩器** 引入了 **无监督预训练**。
+*   一个RNN层次结构，每层都试图预测输入，只将"意外"数据传递到下一层。
+*   通过压缩序列表示促进非常深度的学习（深度>1000）。
 
-### Knowledge Distillation
-Schmidhuber also introduced **Distillation** (collapsing a hierarchy into a single net).
-*   A "Teacher" NN compresses its knowledge into a "Student" NN.
-*   The Student imitates the Teacher's behavior.
-*   This principle is now essential for models like **DeepSeek**.
+### 知识蒸馏
+Schmidhuber还引入了 **蒸馏** （将层次结构折叠成单个网络）。
+*   "教师"NN将其知识压缩成"学生"NN。
+*   学生模仿教师的行为。
+*   这个原则现在对 **DeepSeek** 等模型至关重要。
     `
   },
   {
     id: '1991-lstm',
     year: '1991',
-    title: 'Vanishing Gradients & LSTM',
-    content: 'Sepp Hochreiter identifies the Vanishing Gradient problem; leads to LSTM.',
+    title: '梯度消失与LSTM',
+    content: 'Sepp Hochreiter识别梯度消失问题；促成了LSTM的发展。',
     imageKeyword: 'lstm',
     detailedMarkdown: `
-# 1991-1997: LSTM & The Fundamental Problem
+# 1991-1997年：LSTM与基本问题
 
-### The Problem (1991)
-**Sepp Hochreiter** (Schmidhuber's student) formally analyzed the **Vanishing Gradient Problem**: in deep/recurrent networks, error signals vanish or explode as they flow backward in time.
+### 问题（1991年）
+**Sepp Hochreiter** （Schmidhuber的学生）正式分析了 **梯度消失问题**：在深度/循环网络中，误差信号在时间反向流动时会消失或爆炸。
 
-### The Solution: LSTM (1997)
-Published by **Hochreiter & Schmidhuber**.
-*   **Core Idea**: Constant Error Carousels (CECs). By maintaining a residual connection with weight 1.0, error flows indefinitely.
-*   **Impact**: Became the standard for speech recognition (Google, Apple, Amazon) and translation for decades.
-*   **Legacy**: The **most cited AI paper of the 20th Century**.
+### 解决方案：LSTM（1997年）
+由 **Hochreiter & Schmidhuber** 发表。
+*   **核心思想**：常量误差轮（CEC）。通过维持权重为1.0的残差连接，误差无限流动。
+*   **影响**：成为语音识别（谷歌、苹果、亚马逊）和翻译的标准几十年。
+*   **遗产**：**20世纪被引用最多的AI论文**。
     `
   }
 ];

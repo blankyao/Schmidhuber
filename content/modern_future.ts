@@ -4,126 +4,126 @@ export const MODERN_FUTURE_EVENTS: TimelineEvent[] = [
   {
     id: '2015-resnet',
     year: '2015',
-    title: 'Highway Nets & ResNets',
-    content: 'Deep learning jumps from tens of layers to hundreds via Gated Residual Networks.',
+    title: '高速公路网与残差网络',
+    content: '通过门控残差网络，深度学习从几十层跳跃到几百层。',
     imageKeyword: 'network-2',
     detailedMarkdown: `
-# 2015: Very Deep Feedforward NNs
+# 2015年：极深的前馈神经网络
 
-In May 2015, Schmidhuber's team (Srivastava, Greff, Schmidhuber) introduced **Highway Networks**.
-*   **Concept**: Applying the LSTM principle (gated residual connections) to feedforward networks.
-*   **Result**: The first working FNNs with **hundreds of layers**.
+2015年5月，Schmidhuber的团队（Srivastava、Greff、Schmidhuber）引入了 **高速公路网络**。
+*   **概念**：将LSTM原理（门控残差连接）应用于前馈网络。
+*   **结果**：第一个具有 **数百层** 的可用前馈神经网络。
 
-### ResNet (Dec 2015)
-The **ResNet** (He et al.) is essentially a Highway Net with open gates. It became the most cited AI paper of the 21st century. The underlying principle remains the **Constant Error Flow** derived in 1991.
+### 残差网络（2015年12月）
+**残差网络** （He et al.）本质上是一个门打开的高速公路网。它成为21世纪被引用最多的AI论文。其潜在原理仍然是1991年推导出的 **常量误差流**。
     `
   },
   {
     id: '2025-most-cited',
     year: '2025',
-    title: 'Impact & Legacy',
-    content: 'The most cited neural networks (LSTM, ResNet, AlexNet, GANs, Transformers) all build on work done in Schmidhuber\'s labs.',
+    title: '影响与遗产',
+    content: '被引用最多的神经网络（LSTM、ResNet、AlexNet、GAN、变换器）都建立在Schmidhuber实验室工作的基础上。',
     imageKeyword: 'deep',
     detailedMarkdown: `
-# The most cited neural networks all build on work done in my labs
+# 被引用最多的神经网络都建立在我实验室工作的基础上
 
-**Jürgen Schmidhuber (2021, updated Oct 2025)**
+**Jürgen Schmidhuber（2021年，2025年10月更新）**
 
-Modern Artificial Intelligence is dominated by artificial neural networks (NNs) and deep learning. Foundations of the most popular NNs originated in my labs at TU Munich and IDSIA. Here I discuss: 
+现代人工智能由人工神经网络（NN）和深度学习主导。最流行的神经网络的基础起源于我在慕尼黑工业大学和IDSIA的实验室。这里我讨论：
 
-1.  **Long Short-Term Memory (LSTM)**, the most cited AI of the 20th century.
-2.  **ResNet**, the most cited AI of the 21st century, an open-gated variant of our earlier Highway Net (a gated ResNet) which was 10 times deeper than previous feedforward NNs.
-3.  **AlexNet and VGG Net**, two highly cited NNs building on our similar earlier DanNet: the first deep convolutional NN to win image recognition competitions and achieve superhuman performance (2011).
-4.  **Generative Adversarial Networks (GANs)**, an instance of my earlier Adversarial Artificial Curiosity.
-5.  **Variants of Transformers**, unnormalized linear Transformers are formally equivalent to my 1991 Fast Weight Programmers.
+1.  **长短期记忆网络（LSTM）**，20世纪被引用最多的AI。
+2.  **残差网络**，21世纪被引用最多的AI，是我们早期高速公路网络（一种门控残差网络）的门打开变体，比以前的前馈神经网络深10倍。
+3.  **AlexNet和VGG网络**，两个高度引用的神经网络，建立在我们类似的早期DanNet基础上：第一个赢得图像识别比赛并实现超人类性能的深度卷积神经网络（2011年）。
+4.  **生成对抗网络（GAN）**，是我早期对抗性人工好奇心的一个实例。
+5.  **变换器的变体**，非归一化线性变换器形式上等价于我1991年的快速权重编程器。
 
-Most of this started with our **Annus Mirabilis of 1990-1991** when compute was millions of times more expensive than today. Back then we laid foundations of **Generative AI**, publishing principles of GANs (now used for deepfakes), Transformers (the T in ChatGPT), Pre-training for deep NNs (the P in ChatGPT), NN distillation, and DeepSeek. 
+其中大部分始于我们的 **1990-1991奇迹年**，当时的计算成本比今天昂贵数百万倍。那时我们奠定了 **生成AI** 的基础，发布了GAN原则（现在用于深度伪造）、变换器（ChatGPT中的T）、深度神经网络的预训练（ChatGPT中的P）、神经网络蒸馏和DeepSeek的原则。
 
-As of 2025, three of the eight most-cited scientific articles of the 21st century, across all disciplines, are about NNs: #1, #7, and #8. They are based directly on the techniques published in our previous work mentioned above.
+截至2025年，21世纪所有学科中被引用最多的八篇科学文章中有三篇是关于神经网络的：第1、第7和第8篇。它们直接基于上述我们先前工作中发表的技术。
 
 ---
 
 ### (1) LSTM
-According to Google Scholar, the most cited AI paper of the 20th century is our 1997 journal publication on **Long Short-Term Memory (LSTM)**. To the best of my knowledge, it is also the most cited Computer Science paper of the 20th century. LSTM NNs are now permeating the modern world, with innumerable applications including in healthcare, learning robots, game playing, speech processing, and machine translation. They are used billions of times a day by countless people. This led Bloomberg to say LSTM is arguably the most commercial AI achievement. LSTMs as we know them today go beyond earlier work and were made possible through my students Sepp Hochreiter, Felix Gers, Alex Graves, Daan Wierstra, and others.
+根据谷歌学术的数据，20世纪被引用最多的AI论文是我们1997年关于 **长短期记忆网络（LSTM）** 的期刊出版物。据我所知，它也是20世纪被引用最多的计算机科学论文。LSTM神经网络现在渗透到现代世界，有无数应用，包括医疗保健、学习机器人、游戏、语音处理和机器翻译。它们每天被无数人使用数十亿次。这导致彭博社说LSTM可以说是最商业化的AI成就。我们今天所知的LSTM超越了早期工作，并通过我的学生Sepp Hochreiter、Felix Gers、Alex Graves、Daan Wierstra等人得以实现。
 
-### (2) Highway Net to ResNet
-The most cited paper of the 21st century is about **deep residual learning** (Dec 2015). It cites our earlier **Highway Net** (May 2015) and describes a variant thereof: the ResNet. Highway Nets were the first working gradient-based feedforward NNs with hundreds of layers, 10 times deeper than previous FNNs. ResNets are like Highway Nets whose gates remain always open. In turn, Highway Nets are gated ResNets. Highway Nets showed how very deep NNs can be trained by gradient descent, and perform roughly as well as ResNets on ImageNet. They were made possible through my students Rupesh Kumar Srivastava and Klaus Greff. The USPTO granted a patent for this invention to NNAISENSE in 2021. All of this was based on the residual connections introduced in 1991 by my student Sepp Hochreiter to solve the vanishing gradient problem.
+### (2) 高速公路网络到残差网络
+21世纪被引用最多的论文是关于 **深度残差学习** （2015年12月）。它引用了我们早期的 **高速公路网络** （2015年5月）并描述了其变体：残差网络。高速公路网络是第一个具有数百层的基于梯度的可用前馈神经网络，比以前的前馈神经网络深10倍。残差网络就像门始终保持打开的高速公路网络。反过来，高速公路网络就是门控残差网络。高速公路网络展示了如何通过梯度下降训练非常深的神经网络，并在ImageNet上表现与残差网络大致相同。它们通过我的学生Rupesh Kumar Srivastava和Klaus Greff得以实现。美国专利商标局于2021年授予NNAISENSE这项发明的专利。所有这些都是基于我的学生Sepp Hochreiter在1991年引入的残差连接，以解决梯度消失问题。
 
-Remarkably, the most cited AIs of the 20th and 21st century (1 & 2) are closely connected, because the Highway Net is actually the feedforward NN version of our recurrent LSTM. Deep learning is all about NN depth. LSTMs brought essentially unlimited depth to supervised recurrent NNs; Highway Nets brought it to feedforward NNs.
+值得注意的是，20世纪和21世纪被引用最多的AI（1和2）密切相关，因为高速公路网络实际上是我们循环LSTM的前馈神经网络版本。深度学习完全是关于神经网络深度的。LSTM为监督循环神经网络带来了基本上无限的深度；高速公路网络为前馈神经网络带来了无限深度。
 
-### (3) DanNet to AlexNet to VGG Net
-The fourth most-cited AI paper of the 21st century describes **AlexNet** (2012), a convolutional NN (CNN) similar to our earlier **DanNet** (2011). DanNet had a temporary monopoly on winning computer vision contests and won 4 of them before AlexNet arrived on the scene. At the IJCNN 2011 computer vision competition in Silicon Valley, DanNet crushed the competition, performing three times better than the closest competitor (by LeCun's team), and twice as good as humans. AlexNet cited DanNet but also used ReLUs (1969) and stochastic delta rule/dropout (1990) without citation. DanNet and AlexNet actually followed our earlier work on supervised deep NNs (2010) which abandoned the unsupervised pre-training for deep NNs introduced by myself in 1991—and later championed by an AlexNet co-author. Another of the most cited NNs of the 21st century—the VGG network—is also similar to DanNet (also using its trick of increasing NN depth through small convolution filters). Other highly cited CNNs further extended the work of 2011. DanNet was made possible through my postdoc Dan Ciresan with the help of Ueli Meier and Jonathan Masci.
+### (3) DanNet到AlexNet到VGG网络
+21世纪被引用最多的第四篇AI论文描述了 **AlexNet** （2012年），这是一个卷积神经网络（CNN），类似于我们早期的 **DanNet** （2011年）。DanNet在赢得计算机视觉比赛方面暂时垄断，在AlexNet出现之前赢得了4个比赛。在2011年硅谷的IJCNN计算机视觉比赛中，DanNet碾压了竞争对手，表现比最接近的竞争对手（Yann LeCun的团队）好三倍，是人类表现的两倍。AlexNet引用了DanNet，但也使用了ReLU（1969年）和随机增量规则/Dropout（1990年）而没有引用。DanNet和AlexNet实际上遵循了我们早期关于监督深度神经网络的工作（2010年），该工作放弃了我在1991年引入的深度神经网络的无监督预训练——后来由AlexNet的一位合著者推广。21世纪另一个被引用最多的神经网络——VGG网络——也与DanNet相似（也使用其通过小卷积滤波器增加神经网络深度的技巧）。其他高度引用的CNN进一步扩展了2011年的工作。DanNet通过我的博士后Dan Ciresan在Ueli Meier和Jonathan Masci的帮助下得以实现。
 
-### (4) Curiosity to GANs
-Another highly cited NN paper of 2014 on **Generative Adversarial Networks (GANs)** describes a system similar to my adversarial NNs using Predictability Minimization for creating disentangled representations (1991). In fact, GANs are a simple application of my even earlier popular **Adversarial Curiosity Principle from 1990** where two dueling NNs (a generator and a predictor that sees the generator's output) are trying to maximize each other's loss in a minimax game: the first NNs that were both generative and adversarial. GANs are an instance of this where the trials are constrained such that they remain very short, like in bandit problems.
+### (4) 好奇心到GAN
+2014年另一篇关于 **生成对抗网络（GAN）** 的高度引用神经网络论文描述了一个类似于我的对抗性神经网络的系统，该系统使用可预测性最小化来创建解纠缠表示（1991年）。事实上，GAN是我甚至更早流行的 **1990年对抗好奇心原则** 的简单应用，其中两个对抗神经网络（一个生成器和一个看到生成器输出的预测器）试图在极大极小博弈中最大化彼此的损失：第一个既是生成性又是对抗性的神经网络。GAN是它的一个实例，其中试验受到约束，使它们保持非常短，就像强盗问题一样。
 
-### (5) Linear Transformers to Quadratic Transformers
-The third most-cited AI paper of the 21st century is about quadratic **Transformer NNs** (2017). It turns out that Transformers (see the T in ChatGPT) are a variant of my 1991 **Fast Weight Controllers or Fast Weight Programmers** which are now called unnormalized linear Transformers with linearized self-attention. The 1991 linear Transformers are efficient in the sense that they scale linearly with the context size. The self-attention in the 2017 quadratic Transformers (scaling quadratically with the context size) combines this with a projection and softmax (using attention terminology like the one I introduced in 1993). My 1991 unnormalized linear Transformers separated storage and control like in traditional computers, but in an adaptive and fully neural way (rather than in a hybrid fashion).
-
----
-
-### Industry Impact
-The world's most valuable companies (NVIDIA, Microsoft, Apple, Google, Meta, others) were deeply influenced by our contributions above. 
-*   The paper on ResNet—the open-gated variant of our Highway Net—was published by **Microsoft**, and its first author was hired by **Facebook**. 
-*   Most of the AlexNet/VGG Net authors—who built on our 2011 DanNet—went to **Google**. 
-*   Google also published the 2017 quadratic Transformer closely related to my unnormalized linear Transformer of 1991, and bought the company **DeepMind** co-founded by a student from my lab (now the core of Google). 
-*   The second author of the DanNet papers and the first author of a 2014 paper on GANs (an instance of my ancient Adversarial Curiosity) were hired by **Apple**. 
-*   All of these companies have also made extensive use of our LSTM.
-
-### DeepSeek (Jan 2025)
-In January 2025, the **DeepSeek Sputnik** wiped out a trillion USD from the stock market. DeepSeek-R1 used elements of my 2015 reinforcement learning (RL) prompt engineer and its 2018 refinement which collapses the 2015 RL machine and its world model into a single net through the neural net distillation procedure of 1991: a distilled chain of thought system.
+### (5) 线性变换器到二次变换器
+21世纪被引用最多的第三篇AI论文是关于二次 **变换器神经网络** （2017年）。事实证明，变换器（见ChatGPT中的T）是我1991年 **快速权重控制器或快速权重编程器** 的变体，现在被称为具有线性化自注意力的非归一化线性变换器。1991年的线性变换器是高效的，因为它们随上下文大小线性缩放。2017年二次变换器中的自注意力（随上下文大小二次缩放）将其与投影和softmax结合起来（使用我在1993年引入的注意力术语）。我1991年的非归一化线性变换器像传统计算机一样分离存储和控制，但是以适应性的、完全神经网络的方式（而不是混合方式）。
 
 ---
 
-### Concluding Remarks & Disclaimer
-Of course, citation counts are poor indicators of truly pioneering work. As I pointed out in Nature (2011): "like the less-than-worthless collateralized debt obligations that drove the 2008 financial bubble, citations are easy to print and inflate, providing an incentive for professors to maximize citation counts instead of scientific progress."
+### 行业影响
+世界上最有价值的公司（英伟达、微软、苹果、谷歌、Meta等）深受我们上述贡献的影响。
+*   关于残差网络——我们高速公路网络的门打开变体——的论文由 **微软** 发表，其第一作者被 **Facebook** 雇佣。
+*   大多数AlexNet/VGG网络的作者——建立在我们2011年DanNet基础上——去了 **谷歌**。
+*   谷歌还发表了2017年二次变换器，与我1991年的非归一化线性变换器密切相关，并收购了 **DeepMind** 公司，该公司由我实验室的一名学生共同创立（现在是谷歌的核心）。
+*   DanNet论文的第二作者和2014年GAN论文的第一作者（我的古代对抗好奇心的一个实例）被 **苹果** 雇佣。
+*   所有这些公司也广泛使用了我们的LSTM。
 
-**Deep Learning History**
-Deep learning was—in fact—born in 1965 in Ukraine (back then the USSR) with the first nets of arbitrary depth that really learned, going beyond the "shallow learning" of Gauss and Legendre around 1800. Soon afterwards, multilayer perceptrons learned internal representations through stochastic gradient descent in Japan. A few years later, modern backpropagation (the reverse mode of automatic differentiation) was published in Finland (1970). The basic deep convolutional NN architecture was invented in the 1970s in Japan. We are standing on the shoulders of these works and many others.
-
-Gradient-based unsupervised or self-supervised adversarial networks that duel each other in a minimax game originated in Munich (also the birthplace of the first self-driving cars in traffic). The principles of linear Transformers, NN distillation, and the fundamental problem of backpropagation-based Deep Learning were also discovered in Munich (1991). So were the first "modern" Deep Learners to overcome this problem, through (1) unsupervised or self-supervised pre-training (1991), and (2) Long Short-Term Memory. LSTM was further developed in Switzerland, which is also home of the first image recognition contest-winning deep GPU-based CNNs, the first superhuman visual pattern recognition (2011), and the first very deep, working feedforward NNs with hundreds of layers.
-
-In the 2010s, all of this work was feverishly built on by an outstanding community of machine learning researchers, engineers, and practitioners to create amazing things that have impacted the lives of billions of people worldwide.
+### DeepSeek（2025年1月）
+2025年1月，**DeepSeek Sputnik** 从股市中抹去了一万亿美元。DeepSeek-R1使用了我2015年强化学习（RL）提示工程师的元素及其2018年的改进，后者通过1991年的神经网络蒸馏程序将2015年RL机器及其世界模型折叠成单个网络：一个蒸馏的思维链系统。
 
 ---
 
-### References
-*   **[AC]** J. Schmidhuber (AI Blog, 2021). 3 decades of artificial curiosity & creativity.
-*   **[DL1]** J. Schmidhuber, 2015. Deep learning in neural networks: An overview. Neural Networks, 61, 85-117.
-*   **[DLH]** J. Schmidhuber (AI Blog, 2022). Annotated History of Modern AI and Deep Learning.
-*   **[LSTM1]** S. Hochreiter, J. Schmidhuber. Long Short-Term Memory. Neural Computation, 9(8):1735-1780, 1997.
-*   **[HW1]** R. K. Srivastava, K. Greff, J. Schmidhuber. Highway networks. Preprints arXiv:1505.00387 (May 2015).
-*   **[GAN1]** I. Goodfellow et al. Generative adversarial nets. NIPS 2014.
-*   **[TR1]** A. Vaswani et al. Attention is all you need. NIPS 2017.
-*   **[DAN]** J. Schmidhuber (AI Blog, 2021). 10-year anniversary. In 2011, DanNet triggered the deep convolutional neural network (CNN) revolution.
-*   **[FWP]** J. Schmidhuber (AI Blog, 2021). 30-year anniversary of Neural nets learn to program neural nets with fast weights—like Transformer variants.
-*   **[DS1]** DeepSeek-AI (2025). DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning.
+### 结语与免责声明
+当然，引用计数是真正开创性工作的糟糕指标。正如我在《自然》（2011年）中指出的那样："就像推动2008年金融泡沫的毫无价值的抵押债务义务一样，引用很容易印刷和膨胀，激励教授最大化引用计数而不是科学进步。"
 
-*(For full list of references, please consult the original document at people.idsia.ch/~juergen)*
+**深度学习历史**
+深度学习实际上于1965年在乌克兰（当时的苏联）诞生，具有真正学习的任意深度的第一个网络，超越了约1800年Gauss和Legendre的"浅层学习"。不久之后，多层感知器通过随机梯度下降在日本学习了内部表示。几年后，现代反向传播（自动微分的反向模式）在芬兰发表（1970年）。基本深度卷积神经网络架构于1970年代在日本发明。我们站在这些工作和许多其他工作的肩膀上。
+
+基于梯度的无监督或自监督对抗网络在极大极小博弈中相互对抗起源于慕尼黑（也是交通中第一辆自动驾驶汽车的诞生地）。线性变换器、神经网络蒸馏和基于反向传播的深度学习的基本问题也是在慕尼黑发现的（1991年）。第一批"现代"深度学习者也是通过以下方式克服这个问题的：（1）无监督或自监督预训练（1991年），和（2）长短期记忆网络。LSTM在瑞士进一步发展，那里也是第一个赢得图像识别比赛的基于GPU的深度卷积神经网络、第一个超人类视觉模式识别（2011年）和第一个具有数百层的非常深的、可用前馈神经网络的所在地。
+
+在2010年代，所有这些工作都被杰出的机器学习研究人员、工程师和从业者社区疯狂地建立在之上，创造了令人惊叹的东西，影响了全世界数十亿人的生活。
+
+---
+
+### 参考文献
+*   **[AC]** J. Schmidhuber（AI博客，2021年）。30年人工好奇心与创造力。
+*   **[DL1]** J. Schmidhuber，2015年。神经网络中的深度学习：概述。神经网络，61, 85-117。
+*   **[DLH]** J. Schmidhuber（AI博客，2022年）。现代AI和深度学习的注释历史。
+*   **[LSTM1]** S. Hochreiter，J. Schmidhuber。长短期记忆。神经计算，9(8):1735-1780, 1997年。
+*   **[HW1]** R. K. Srivastava，K. Greff，J. Schmidhuber。高速公路网络。预印本arXiv:1505.00387（2015年5月）。
+*   **[GAN1]** I. Goodfellow等人。生成对抗网络。NIPS 2014年。
+*   **[TR1]** A. Vaswani等人。注意力就是你所需要的。NIPS 2017年。
+*   **[DAN]** J. Schmidhuber（AI博客，2021年）。10周年纪念。2011年，DanNet引发了深度卷积神经网络（CNN）革命。
+*   **[FWP]** J. Schmidhuber（AI博客，2021年）。神经网络学习用快速权重编程神经网络30周年纪念——像变换器变体一样。
+*   **[DS1]** DeepSeek-AI（2025年）。DeepSeek-R1：通过强化学习激励大语言模型的推理能力。
+
+*（有关完整参考文献列表，请查阅people.idsia.ch/~juergen上的原始文档）*
     `
   },
   {
     id: 'future-omega',
     year: '2040',
-    title: 'The Omega Point',
-    content: 'The timeline of history converges on an Omega point of exponential acceleration.',
+    title: '欧米茄点',
+    content: '历史的时间线汇聚于指数加速的欧米茄点。',
     imageKeyword: 'future',
     detailedMarkdown: `
-# The Broader Context: Big Bang to Omega
+# 更广泛的背景：从大爆炸到欧米茄
 
-Schmidhuber (2014) identified a pattern of **exponential acceleration** in history. Dividing the time intervals between major breakthroughs by 4 leads to a convergence point: **Omega (circa 2040)**.
+Schmidhuber（2014年）确定了历史中 **指数加速** 的模式。将主要突破之间的时间间隔除以4会导致一个收敛点：**欧米茄（约2040年）**。
 
-1.  **Life**: 3.5 billion years ago.
-2.  **Animals**: 900 million years ago.
-3.  **Mammals**: 220 million years ago.
+1.  **生命**：35亿年前。
+2.  **动物**：9亿年前。
+3.  **哺乳动物**：2.2亿年前。
 4.  ...
-5.  **Industrial Revolution**: ~1850.
-6.  **Digital/AI Revolution**: ~1990.
-7.  **Omega**: ~2040.
+5.  **工业革命**：约1850年。
+6.  **数字/AI革命**：约1990年。
+7.  **欧米茄**：约2040年。
 
-### The Future
-*   **Self-Replicating Machines**: AI-controlled robots that can build robot factories (space colonization).
-*   **AI Sphere**: Expansion of intelligence into the solar system and galaxy, driven by the search for resources (energy/matter).
+### 未来
+*   **自我复制机器**：可以建造机器人工厂的AI控制机器人（太空殖民）。
+*   **AI领域**：智能向太阳系和银河系的扩展，由资源（能源/物质）的搜索驱动。
     `
   }
 ];

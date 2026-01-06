@@ -14,9 +14,9 @@ export const TabNavigation: React.FC<TabNavigationProps> = ({ activeTab, onTabCh
       ${fullWidth ? 'w-full' : 'w-auto'}
     `}>
       {[
-        { id: TabView.DOCS, label: 'READER' },
-        { id: TabView.TIMELINE, label: 'MODULES' },
-        { id: TabView.INFO, label: 'INFO' }
+        { id: TabView.DOCS, label: '阅读器' },
+        { id: TabView.TIMELINE, label: '模块' },
+        { id: TabView.INFO, label: '信息' }
       ].map((tab) => {
         const isActive = activeTab === tab.id;
         return (

@@ -73,10 +73,10 @@ export const TimelineView: React.FC<TimelineViewProps> = ({ events, onSelectEven
                   {/* Footer */}
                   <div className="mt-5 pt-3 border-t border-clay-secondary/10 flex items-center justify-between">
                     <span className="text-[9px] font-bold uppercase tracking-widest text-clay-secondary/40">
-                      Module {index + 1}
+                      模块 {index + 1}
                     </span>
                     <span className={`text-[9px] font-bold ${isSelected ? 'text-clay-primary' : 'text-clay-secondary'} opacity-0 group-hover:opacity-100 transition-opacity uppercase tracking-wider`}>
-                      Open →
+                      打开 →
                     </span>
                   </div>
                 </ClayCard>
